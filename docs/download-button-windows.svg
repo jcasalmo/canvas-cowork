@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="64" viewBox="0 0 300 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F7BD8"/>
+      <stop offset="1" stop-color="#0063B8"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="299" height="63" rx="16" fill="url(#bg)" stroke="#004E93"/>
+  <g fill="#fff" transform="translate(27 18)">
+    <rect x="0" y="0" width="13" height="13"/>
+    <rect x="15" y="0" width="13" height="13"/>
+    <rect x="0" y="15" width="13" height="13"/>
+    <rect x="15" y="15" width="13" height="13"/>
+  </g>
+  <text x="74" y="31" fill="#fff" font-family="'Segoe UI Variable Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="600">Download for Windows</text>
+  <text x="74" y="49" fill="#fff" fill-opacity="0.8" font-family="'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13">Beta · Windows 10 or 11</text>
+</svg>
